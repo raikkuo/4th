@@ -21,7 +21,7 @@ const CONFIG = {
   letter:
 `Look at that. Four stars, and together they draw a path that leads straight to us.
 
-thank you for every laughter, moments, fights, the good and bad days with you. I will always choose a lifetime where you're a part of it. I love you so much and I never regretted a single thing that ever happened. thank you so much for staying here by my side. I love you so much, my dearest:).`,
+Thank you for every laughter, every moment, every fight, and every good and bad day with you. I don't take any of it for granted, because every single one of them led me to where we are now. Even on the hard days, I never doubted us. The fights, the silly misunderstandings, and the nights when we were both tired and a little stubborn only showed me how real this is. You stayed, you listened, you grew with me, and you chose me again, even when it wasn't easy, and that means more to me than I know how to say. You make ordinary days feel special, and a simple conversation with you can turn my whole mood around, because home feels like wherever you are. I will always choose a lifetime where you're a part of it, and if I could go back to the very beginning, I'd choose the same path, the same days, and the same you, over and over. I never regretted a single thing that ever happened, because every moment, good or bad, brought me closer to you. Thank you so much for staying here by my side. I promise to keep choosing you, to keep trying, and to keep making you smile like you make me smile every day. Happy 4th monthsary, my dearest. I love you so much.`,
   ending: "Forever and always, one star at a time 💫",
   foreverButton: "Month 5 and beyond? 💫",
 
