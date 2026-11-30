@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Little Universe ✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<div id="intro">
+  <div class="hand" style="font-size:1.5rem;color:var(--soft)" id="forHer"></div>
+  <h1 id="title"></h1>
+  <p id="introText"></p>
+  <button id="begin">Look up ✨</button>
+</div>
+
+<div id="sky">
+  <div id="head"><h1 id="skyTitle"></h1><p id="hint"></p></div>
+  <svg id="lines" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+  <div id="stars"></div>
+  <div id="toast"></div>
+  <div id="bar"><div id="count"></div><button id="wish">Make a wish 🌠</button></div>
+</div>
+
+<div id="card"><div>
+  <h3 id="cTitle"></h3><p id="cText"></p>
+  <div id="cExtra"></div>
+  <button id="cClose">Close</button>
+</div></div>
+
+
+<!-- config.js = your names, dates, memories, letter. Edit that file only. -->
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
